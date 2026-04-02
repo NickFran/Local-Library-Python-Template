@@ -70,7 +70,9 @@ Here are the abstracted steps,
 * import your modules into __init__.py (every single package (sub folder) needs their own version of this file)
 * update the toml file
 * open a terminal in the root folder, type the following
-* "pip install -e ."
+```bash
+pip install -e .
+```
 
 Read below for a full tutorial.
 
@@ -93,7 +95,9 @@ Read below for a full tutorial.
 * initializing the library
     * once all packages are setup and the toml is filled out properly,
     * open a terminal at the location of the library root folder
-    * type "pip install -e ."
+    ```bash
+    pip install -e .
+    ```
 
 you are now done.
 You should be able to create a new python file anywhere and type,
