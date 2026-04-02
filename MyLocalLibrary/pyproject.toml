@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "MyLocalLibrary"
+version = "0.0.1"
+description = "My personal library of functionality"
+dependencies = [] # Add any external libs your code needs (e.g., "pandas")
+
+[tool.setuptools]
+packages = ["MyMathLib", "MyPrintLib"]

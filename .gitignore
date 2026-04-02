@@ -1,0 +1,12 @@
+# Python build/dist artifacts
+*.egg-info/
+build/
+dist/
+
+# Python caching (prevents those annoying __pycache__ folders)
+__pycache__/
+*.py[cod]
+
+# Environment/Settings
+.vscode/
+.venv/
