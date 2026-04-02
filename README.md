@@ -67,7 +67,7 @@ This template has 95% of the the code setup.
 Here are the abstracted steps,
 * Copy the MyLocalLibrary root folder to your device, put it wherever you want.
 * add as many sub folders as you need for your packages and fill them with code files to build your package to have as much functionality as you need it to have
-* import your modules into __init__.py (every single package (sub folder) needs their own version of this file)
+* import your modules into `__init__.py` (every single package (sub folder) needs their own version of this file)
 * update the toml file
 * open a terminal in the root folder, type the following
 ```bash
@@ -80,7 +80,7 @@ Read below for a full tutorial.
 ## Preparing a new package
 * preparing a new package
     * create new sub folder, add code files
-    * when done with code, create an __init__.py file in the sub folder,
+    * when done with code, create an `__init__.py` file in the sub folder,
     * do "from . import {module}" inside the __init__.py
     * add a line like this for each module in the package
     * add the name of the new package in the packages array in the toml
@@ -94,7 +94,7 @@ Read below for a full tutorial.
 ## Initializing the library
 * initializing the library
     * once all packages are setup and the toml is filled out properly,
-    * open a terminal at the location of the library root folder
+    * open a terminal at the location of the library root folder, type the following,
     ```bash
     pip install -e .
     ```
@@ -119,10 +119,11 @@ there is a chance that although the code works, the import statement says "could
 
 
 ### additional info
-* its important to point out that at no point do you have to import the library, you import its modules. (thats atleast how its done here in this template)
+* no need for library name in imports
+    * its important to point out that at no point do you have to import the library, you import its modules. (thats atleast how its done here in this template)
 
 * .egg-info
     * if you see this file in your libraries root folder, dont wory, its normal. (its the metastata of the library)
 
 * "Can I keep adding to my library after its setup?"
-    Yes, you can literally just create a new sub folder for a new package, add all your modules, setup the __init__.py, update the toml, and your good to start importing the new package. You dont even need to re-run a command.
+    * Yes, you can literally just create a new sub folder for a new package, add all your modules, setup the `__init__.py`, update the toml, and your good to start importing the new package. You dont even need to re-run a command.
